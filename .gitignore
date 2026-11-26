@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+*.pdf
+Lab14_SE-A_template.ipynb
